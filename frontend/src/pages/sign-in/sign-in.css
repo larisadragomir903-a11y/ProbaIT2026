@@ -1,0 +1,14 @@
+.signincontainer{
+    width: 1920px;
+    height: 1080px;
+}
+
+.title-wraper{
+    color: white;
+    font-size: 36px;
+    text-align: center;
+    vertical-align: middle;
+    font-family: 'Montserrat', sans-serif;
+    margin-top: 70px;
+    font-style: bold;
+}

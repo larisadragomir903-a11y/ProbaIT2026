@@ -1,0 +1,36 @@
+.container{
+  height: 1000px;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-testoasa{
+  position: absolute;
+  background-image: url('./assets/testoasa.png');
+  top: 100px;
+  left: 0;
+  width: 502px;
+  height:502px;
+  z-index: -1;
+}
+
+.bg-group{
+  position: absolute;
+  top: 163px;
+  left: 1000px;
+  background-image: url('./assets/group.png');
+  width: 704.12px;
+  height: 934.96px;
+  z-index: -1;
+}
+
+.bg-robotei{
+  position: absolute;
+  left: -150px;
+  width: 1538px;
+  height: 769px;
+  top: 600px;
+  z-index: -1;
+}

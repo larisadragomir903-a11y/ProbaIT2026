@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.inputwrapper{
+    height: 50px;
+    width: 693px;
+    border: 2px solid transparent;
+    border-bottom: 2px solid white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Montserrat', sans-serif;
+}
+input{
+    height: 30px;
+    width: 500px;
+    background-color: transparent;
+    color: white;
+    align-items: center;
+    border: none;
+}
+.img{
+    height: 30px;
+    width: 30px;
+}
