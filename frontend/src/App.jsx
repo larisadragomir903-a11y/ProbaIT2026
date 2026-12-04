@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import SignUp from './pages/sign-up/sign-up.jsx'
-import Navbar from './pages/navbar.jsx'
+import Navbar from './pages/navbar/navbar.jsx'
 import Testoasa from './assets/testoasa.png'
 import Robotei from './assets/robotei.png'
 import Group from './assets/Group.png'
