@@ -23,19 +23,29 @@
     font-style: bold;
 }
 
-.signupbuttoncontainer{
-   width: 344px;
-   height: 74px;
-   top: 792px;
-   left: 789px;
+.signupbutton-wrapper{
+   right: auto;
+   bottom: auto;
+   left: auto;
+   top: 50 px;
    border-radius: 15px;
    z-index: 2;
-   text-align: center;
-   flex-direction: column;
+   position: relative;
    display: flex;
+   align-items: center;
+   justify-content: center;
+   margin: 20px, auto, 0;
+   font-size: 32px;
+   font-family: 'Montserrat', sans-serif;
+   font-style: bold;
 }
 
-.signup-wrapper{
+button{
+    width: 344px;
+    height: 74px;
+    border: none;
+    border-radius: 15px;
+    background-color: #322E33;
     color: white;
     font-size: 36px;
     text-align: center;
@@ -43,4 +53,5 @@
     font-family: 'Montserrat', sans-serif;
     margin-top: 70px;
     font-style: bold;
+    cursor: pointer;
 }
