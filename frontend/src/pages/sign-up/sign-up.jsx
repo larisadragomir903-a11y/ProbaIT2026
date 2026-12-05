@@ -15,6 +15,19 @@ export default function SignUp(){
     const [rememberpassword, setRememberPassword]=useState()
     const [rememberconfirmpassword, setRememberConfirmPassword]=useState()
 
+    const server= 'http://localhost:2375'
+    async function handlesignup(name, email, phone, password, confirmpass){
+        const val=await fetch(server+'/user-post', {
+                method: 'POST',
+                body: {
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    password: password,
+                    confirmpassword: confirmpass
+                }
+        })
+    }
     return(
      <div className="signupcontainer">
                 <div className="title-wraper">
@@ -29,9 +42,10 @@ export default function SignUp(){
                 </div>
                 <div className="signupbutton-wrapper">
                     <button 
-                    onClick={()=>(
+                    onClick={()=>{
+                        handlesignup(remembername, rememberemail, rememberphone, rememberpassword, rememberconfirmpassword)
                         console.log(remembername, rememberemail, rememberphone, rememberpassword, rememberconfirmpassword)
-                    )}
+                    }}
                     >
                         Sign Up
                     </button>
