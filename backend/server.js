@@ -4,6 +4,7 @@ import cors from "cors"
 
 const app=express();
 const PORT=2375;
+const uri="mongodb+srv://larisadragomir903_db_user:larisaDB67_@bendlarisa.ntokvbi.mongodb.net/"
 
 mongoose.connect("mongodb+srv://larisadragomir903_db_user:larisaDB67_@bendlarisa.ntokvbi.mongodb.net/").then(() =>{
     console.log("da ma daa");
