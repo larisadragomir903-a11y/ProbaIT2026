@@ -9,25 +9,29 @@ import { useState } from "react"
 
 export default function SignUp(){
 
-    const [remembername, setRememberFullName]=useState()
-    const [rememberemail, setRememberEmail]=useState()
-    const [rememberphone, setRememberPhoneNumber]=useState()
-    const [rememberpassword, setRememberPassword]=useState()
-    const [rememberconfirmpassword, setRememberConfirmPassword]=useState()
+    const [remembername, setRememberFullName]=useState("");
+    const [rememberemail, setRememberEmail]=useState("");
+    const [rememberphone, setRememberPhoneNumber]=useState("");
+    const [rememberpassword, setRememberPassword]=useState("");
+    const [rememberconfirmpassword, setRememberConfirmPassword]=useState("");
 
     const server= 'http://localhost:2375'
-    async function handlesignup(name, email, phone, password, confirmpass){
+
+    async function handlesignup(name, email, phone, password, confirmpassword){
+        const requestBody={
+            name: name,
+            email: email,
+            phone: phone,
+            password: password,
+            confirmpassword: confirmpassword
+        }
         const val=await fetch(server+'/user-post', {
                 method: 'POST',
-                body: {
-                    name: name,
-                    email: email,
-                    phone: phone,
-                    password: password,
-                    confirmpassword: confirmpass
-                }
+                headers: {"content-type": "application/json"},
+                body: JSON.stringify(requestBody)
         })
     }
+
     return(
      <div className="signupcontainer">
                 <div className="title-wraper">

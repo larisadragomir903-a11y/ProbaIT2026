@@ -4,9 +4,15 @@ import cors from "cors"
 
 const app=express();
 const PORT=2375;
-const uri="mongodb+srv://larisadragomir903_db_user:CvNOr7LyLj684Jl8@bendlarisa.ntokvbi.mongodb.net/"
+
+mongoose.connect("mongodb+srv://vladboomer1_db_user:admin@cluster0.wxudaxx.mongodb.net/").then(() =>{
+    console.log("da ma daa");
+}).catch((e) =>{
+    console.log(e);
+})
 
 app.use(cors())
+app.use(express.json())
 
 async function startServer() {
   try {
@@ -31,17 +37,25 @@ const userSchema=new mongoose.Schema({
 
 const userModel= new mongoose.model("users", userSchema);
 
-app.post("/user-post", (req, res)=>{
+app.post("/user-post", async (req, res)=>{
 
+    console.log(req.body);
+    
     userModel.create({
             name: req.body.name,
-            phonenumber: req.body.phonenumber,
+            phonenumber: req.body.phone,
             email: req.body.email,
             password: req.body.password,
-            confirm: req.body.confirm
+            confirmpass: req.body.confirmpass
     });
 
-    res.status().send()
+    res.status(200).send()
+})
+
+app.listen(PORT, () =>{
+
+    console.log("Viata de caine");
+
 })
 
 startServer();
